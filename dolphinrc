@@ -1,0 +1,26 @@
+MenuBar=Disabled
+
+[ContentDisplay]
+ElidingMode=Right
+UseShortRelativeDates=false
+
+[ContextMenu]
+ShowCopyMoveMenu=true
+
+[General]
+BrowseThroughArchives=true
+Version=202
+ViewPropsTimestamp=2026,9,15,22,33,22.157
+
+[KFileDialog Settings]
+Places Icons Auto-resize=false
+Places Icons Static Size=22
+
+[MainWindow]
+MenuBar=Disabled
+
+[PreviewSettings]
+Plugins=appimagethumbnail,glycin-heif,glycin-image-rs,glycin-jxl,glycin-svg,opendocumentthumbnail,kraorathumbnail,audiothumbnail,imagethumbnail,exrthumbnail,jpegthumbnail,windowsimagethumbnail,svgthumbnail,windowsexethumbnail,comicbookthumbnail,directorythumbnail,textthumbnail,djvuthumbnail,cursorthumbnail,ebookthumbnail
+
+[UiSettings]
+ColorScheme=BreezeLight

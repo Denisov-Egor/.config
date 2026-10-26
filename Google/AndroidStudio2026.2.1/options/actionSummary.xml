@@ -1,0 +1,25 @@
+<application>
+  <component name="ActionsLocalSummary">
+    <e n="EditorPaste">
+      <i c="1" l="1792529758296" />
+    </e>
+    <e n="WelcomeScreen.CreateNewProject">
+      <i c="2" l="1792532337728" />
+    </e>
+    <e n="WelcomeScreen.RunAndroidSdkManager">
+      <i c="1" l="1792529729412" />
+    </e>
+    <e n="WelcomeScreen.RunDeviceManager2">
+      <i c="1" l="1792532385178" />
+    </e>
+    <e n="com.intellij.openapi.ui.impl.DialogWrapperPeerImpl$AnCancelAction">
+      <i c="1" l="1792529779537" />
+    </e>
+    <e n="com.intellij.openapi.wm.impl.welcomeScreen.NotificationEventAction">
+      <i c="1" l="1792529722081" />
+    </e>
+    <e n="com.intellij.openapi.wm.impl.welcomeScreen.WelcomeScreenComponentFactory$4">
+      <i c="1" l="1792529711320" />
+    </e>
+  </component>
+</application>

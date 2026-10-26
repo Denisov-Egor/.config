@@ -1,0 +1,126 @@
+# Application caches
+**/Cache/
+**/Caches/
+**/Code Cache/
+**/GPUCache/
+**/DawnCache/
+**/GrShaderCache/
+**/logs/
+**/Crashpad/
+**/CachedData/
+**/CachedExtensionVSIXs/
+**/WebStorage/
+**/blob_storage/
+**/Service Worker/CacheStorage/
+**/optimization_guide_model_store/
+
+# Temporary files
+**/tmp/
+**/temp/
+**/*.log
+**/*.tmp
+**/*.lock
+
+# Browser profiles and personal session data
+google-chrome/
+mozilla/
+Microsoft/
+**/Session Storage/
+**/Local Storage/leveldb/
+
+# Sensitive credentials and private keys
+.env
+.env.*
+**/secrets/
+**/credentials.json
+**/token.json
+**/Cookies
+**/Cookies-journal
+**/Login Data
+**/Login Data For Account
+**/Web Data
+**/Network/Cookies
+**/Network/Cookies-journal
+
+# Large downloaded application packages
+**/CachedExtensionVSIXs/
+
+# Chromium / Electron runtime data
+**/DawnGraphiteCache/
+**/DawnWebGPUCache/
+**/Shared Dictionary/
+**/SharedStorage/
+**/Service Worker/
+**/DIPS
+**/Network Persistent State
+**/TransportSecurity
+**/Trust Tokens
+**/Trust Tokens-journal
+**/Local State
+**/Partitions/
+**/User/History/
+**/CachedConfigurations/
+**/CachedProfilesData/
+**/Crash Reports/
+**/Code Cache/
+**/GPUCache/
+**/blob_storage/
+**/Session Storage/
+**/Local Storage/
+**/IndexedDB/
+**/databases/
+**/CacheStorage/
+**/File System/
+**/WebStorage/
+**/*.bdic
+
+# Applications: runtime data, sessions and downloaded binaries
+discord/
+YandexMusic/
+google-chrome/
+mozilla/
+
+# VS Code and Code - OSS: runtime state and caches
+Code/Cache/
+Code/Code Cache/
+Code/GPUCache/
+Code/logs/
+Code/CachedData/
+Code/CachedExtensionVSIXs/
+Code/agentSessionData/
+Code/User/History/
+Code/User/workspaceStorage/
+Code/User/globalStorage/
+Code/User/profiles/*/globalStorage/
+Code - OSS/Cache/
+Code - OSS/Code Cache/
+Code - OSS/GPUCache/
+Code - OSS/logs/
+Code - OSS/CachedData/
+Code - OSS/CachedExtensionVSIXs/
+Code - OSS/agentSessionData/
+Code - OSS/User/History/
+Code - OSS/User/workspaceStorage/
+Code - OSS/User/globalStorage/
+Code - OSS/User/profiles/*/globalStorage/
+
+# Application databases and transient state
+**/*.db-shm
+**/*.db-wal
+**/SingletonLock
+**/SingletonCookie
+**/SingletonSocket
+
+# Document backups
+**/backup/
+**/*.bak
+**/*.tmp
+
+# IDE state and local databases
+Code/User/profiles/*/globalStorage/
+Code - OSS/User/profiles/*/globalStorage/
+Google/AndroidStudio*/app-internal-state.db
+Google/AndroidStudio*/updatedBrokenPlugins.db
+**/state.vscdb
+**/state.vscdb.backup
+**/lastSyncglobalState.json
