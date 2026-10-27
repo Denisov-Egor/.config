@@ -1,0 +1,70 @@
+<application>
+  <component name="ModelDataProviders">
+    <option name="providerDetails">
+      <list>
+        <ProviderDetails>
+          <option name="description" value="Gemini" />
+          <option name="providerType" value="GEMINI" />
+        </ProviderDetails>
+        <ProviderDetails>
+          <option name="description" value="Gemini" />
+          <option name="providerType" value="GEMINI_CONSUMER" />
+        </ProviderDetails>
+        <ProviderDetails>
+          <option name="description" value="Gemini" />
+          <option name="providerType" value="GEMINI_ENTERPRISE" />
+        </ProviderDetails>
+        <ProviderDetails>
+          <option name="description" value="Gemini" />
+          <option name="providerType" value="GEMINI_ENTERPRISE_V2" />
+        </ProviderDetails>
+        <ProviderDetails>
+          <option name="description" value="Google AI Studio" />
+          <option name="providerType" value="AI_STUDIO" />
+          <option name="providerData" value="&lt;AIStudioProviderData&gt;&#10;  &lt;option name=&quot;defaultApiKey&quot; value=&quot;&quot; /&gt;&#10;&lt;/AIStudioProviderData&gt;" />
+        </ProviderDetails>
+        <ProviderDetails>
+          <option name="description" value="Gemma" />
+          <option name="modelList">
+            <list>
+              <ModelDetails>
+                <option name="identifier" value="google/gemma-4-4b-it" />
+                <option name="name" value="Gemma 4 4B" />
+              </ModelDetails>
+              <ModelDetails>
+                <option name="identifier" value="google/gemma-4-12B-it" />
+                <option name="name" value="Gemma 4 12B" />
+              </ModelDetails>
+              <ModelDetails>
+                <option name="identifier" value="google/gemma-4-26b-it" />
+                <option name="name" value="Gemma 4 26B" />
+              </ModelDetails>
+              <ModelDetails>
+                <option name="identifier" value="google/gemma-4-31B-it" />
+                <option name="name" value="Gemma 4 31B" />
+              </ModelDetails>
+            </list>
+          </option>
+          <option name="providerType" value="GEMMA" />
+          <option name="providerData" value="&lt;GemmaProviderData&gt;&#10;  &lt;option name=&quot;contextLength&quot; value=&quot;16384&quot; /&gt;&#10;  &lt;option name=&quot;inactivityTimeoutMinutes&quot; value=&quot;30&quot; /&gt;&#10;  &lt;option name=&quot;parallelRequestProcessing&quot; value=&quot;false&quot; /&gt;&#10;  &lt;option name=&quot;showDownloadAction&quot; value=&quot;true&quot; /&gt;&#10;  &lt;option name=&quot;specDraftNMax&quot; value=&quot;2&quot; /&gt;&#10;  &lt;option name=&quot;storageLocation&quot; value=&quot;/home/fastik/.android/models&quot; /&gt;&#10;&lt;/GemmaProviderData&gt;" />
+        </ProviderDetails>
+        <ProviderDetails>
+          <option name="description" value="Ollama" />
+          <option name="lastUpdatedTimestamp" value="1793102243577" />
+          <option name="modelList">
+            <list>
+              <ModelDetails>
+                <option name="identifier" value="11434/qwen2.5-coder:7b" />
+                <option name="inputTokenLimit" value="4096" />
+                <option name="name" value="qwen2.5-coder:7b" />
+                <option name="outputTokenLimit" value="4096" />
+              </ModelDetails>
+            </list>
+          </option>
+          <option name="providerType" value="LOCAL" />
+          <option name="providerData" value="&lt;LocalProviderData&gt;&#10;  &lt;option name=&quot;port&quot; value=&quot;11434&quot; /&gt;&#10;&lt;/LocalProviderData&gt;" />
+        </ProviderDetails>
+      </list>
+    </option>
+  </component>
+</application>

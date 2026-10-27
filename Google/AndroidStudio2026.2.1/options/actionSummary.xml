@@ -10,13 +10,16 @@
       <i c="2" l="1793101567595" />
     </e>
     <e n="EditorPaste">
-      <i c="1" l="1792529758296" />
+      <i c="7" l="1793102241358" />
     </e>
     <e n="GoogleLoginV2.LoginService">
       <i c="1" l="1793098433903" />
     </e>
     <e n="RedesignedRunConfigurationSelector">
-      <i c="3" l="1793101342970" />
+      <i c="5" l="1793102459532" />
+    </e>
+    <e n="ShowSettings">
+      <i c="1" l="1793102187184" />
     </e>
     <e n="WelcomeScreen.CreateNewProject">
       <i c="2" l="1792532337728" />
@@ -43,19 +46,19 @@
       <i c="1" l="1793101560727" />
     </e>
     <e n="com.intellij.execution.ui.RunToolbarPopupKt$createRunConfigurationWithInlines$1">
-      <i c="2" l="1793101342309" />
+      <i c="3" l="1793102458804" />
     </e>
     <e n="com.intellij.openapi.ui.DialogWrapper$5">
       <i c="1" l="1793101600410" />
     </e>
     <e n="com.intellij.openapi.ui.NonModalWindowWrapper$installWindowListeners$escAction$1">
-      <i c="3" l="1793101175774" />
+      <i c="4" l="1793102192855" />
     </e>
     <e n="com.intellij.openapi.ui.impl.DialogWrapperPeerImpl$AnCancelAction">
       <i c="1" l="1792529779537" />
     </e>
     <e n="com.intellij.openapi.wm.impl.SquareAnActionButton">
-      <i c="8" l="1793101592869" />
+      <i c="10" l="1793102422521" />
     </e>
     <e n="com.intellij.openapi.wm.impl.welcomeScreen.NotificationEventAction">
       <i c="1" l="1792529722081" />
@@ -73,7 +76,7 @@
       <i c="2" l="1793101594357" />
     </e>
     <e n="editRunConfigurations">
-      <i c="1" l="1793101343569" />
+      <i c="2" l="1793102460196" />
     </e>
   </component>
 </application>

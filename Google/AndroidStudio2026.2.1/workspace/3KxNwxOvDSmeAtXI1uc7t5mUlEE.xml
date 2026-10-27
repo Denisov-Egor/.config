@@ -17,6 +17,15 @@
     }
   }
 }</component>
+  <component name="GitBranchesPopupTreeState">
+    <expand>
+      <path>
+        <item name="TreeRoot" type="c693935c:GitBranchesTreeModel$TreeRoot" />
+        <item name="LOCAL" type="6e158aa5:GitBranchType$LOCAL" />
+      </path>
+    </expand>
+    <select />
+  </component>
   <component name="IdeDocumentHistory">{}</component>
   <component name="IgnoredFileRootStore">
     <option name="generatedRoots">
@@ -215,6 +224,19 @@
       <pane id="Scope" />
     </panes>
   </component>
+  <component name="SplittingTabsState">
+    <tool-windows>
+      <tool-window id="Logcat" selected-tab="0">
+        <tabs>
+          <tab name="Logcat">
+            <content>
+              <panel>{'formattingConfig':{'preset':'STANDARD'},'filter':'','filterMatchCase':false,'isSoftWrap':false}</panel>
+            </content>
+          </tab>
+        </tabs>
+      </tool-window>
+    </tool-windows>
+  </component>
   <component name="ToolWindowManager">
     <layoutV2>
       <window_info active="true" content_ui="combo" id="Project" order="0" visible="true" weight="0.3301047" />
@@ -224,41 +246,42 @@
       <window_info anchor="bottom" id="Terminal" order="1" />
       <window_info anchor="bottom" id="Problems" order="2" />
       <window_info anchor="bottom" id="Problems View" order="3" />
-      <window_info anchor="bottom" id="Logcat" order="4" />
+      <window_info anchor="bottom" id="Logcat" order="4" weight="0.30097562" />
       <window_info anchor="bottom" id="App Quality Insights" order="5" />
-      <window_info anchor="bottom" id="Build" order="6" show_stripe_button="false" weight="0.110731706" />
+      <window_info active="true" anchor="bottom" id="Build" order="6" visible="true" weight="0.30097562" />
       <window_info anchor="bottom" id="Run" order="7" weight="0.33024392" />
       <window_info anchor="right" id="Notifications" order="0" weight="0.20549738" />
       <window_info anchor="right" id="Gradle" order="1" weight="0.20549738" />
       <window_info anchor="right" id="Device Manager" order="2" weight="0.25" />
       <window_info anchor="right" id="Device Manager 2" order="3" weight="0.20549738" />
       <window_info anchor="right" id="Running Devices" order="4" weight="0.21806282" />
-      <window_info active="true" anchor="right" id="StudioBot" order="5" visible="true" weight="0.21806282" />
-      <unified_weights bottom="0.110731706" left="0.3301047" right="0.21806282" />
+      <window_info active="true" anchor="right" id="StudioBot" order="5" visible="true" weight="0.25104713" />
+      <unified_weights bottom="0.30097562" left="0.3301047" right="0.25104713" />
     </layoutV2>
     <recentWindows>
-      <value>StudioBot</value>
       <value>Project</value>
+      <value>Build</value>
+      <value>Logcat</value>
+      <value>StudioBot</value>
       <value>Running Devices</value>
       <value>Device Manager 2</value>
       <value>Gradle</value>
       <value>Notifications</value>
-      <value>Build</value>
       <value>Run</value>
     </recentWindows>
   </component>
   <component name="WindowStateProjectService">
-    <state x="0" y="0" width="894" height="651" key="#com.intellij.execution.impl.EditConfigurationsDialog" timestamp="1793101348608">
+    <state x="0" y="0" width="894" height="675" key="#com.intellij.execution.impl.EditConfigurationsDialog" timestamp="1793102475536">
       <screen x="0" y="0" width="1920" height="1080" />
     </state>
-    <state x="0" y="0" width="894" height="651" key="#com.intellij.execution.impl.EditConfigurationsDialog/0.0.1920.1080@0.0.1920.1080" timestamp="1793101348608" />
+    <state x="0" y="0" width="894" height="675" key="#com.intellij.execution.impl.EditConfigurationsDialog/0.0.1920.1080@0.0.1920.1080" timestamp="1793102475536" />
     <state x="0" y="0" key="ScreenRecorderOptionsDialog" timestamp="1793101289444">
       <screen x="0" y="0" width="1920" height="1080" />
     </state>
     <state x="0" y="0" key="ScreenRecorderOptionsDialog/0.0.1920.1080@0.0.1920.1080" timestamp="1793101289444" />
-    <state x="0" y="0" width="900" height="700" key="SettingsEditor" timestamp="1793101613503">
+    <state x="0" y="0" width="900" height="700" key="SettingsEditor" timestamp="1793102257650">
       <screen x="0" y="0" width="1920" height="1080" />
     </state>
-    <state x="0" y="0" width="900" height="700" key="SettingsEditor/0.0.1920.1080@0.0.1920.1080" timestamp="1793101613503" />
+    <state x="0" y="0" width="900" height="700" key="SettingsEditor/0.0.1920.1080@0.0.1920.1080" timestamp="1793102257650" />
   </component>
 </project>
