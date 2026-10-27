@@ -1,0 +1,24 @@
+<application>
+  <component name="GoogleLoginApplicationSettings">
+    <option name="activeUser" value="programming2028@gmail.com" />
+    <option name="userEmail2FeaturesStore">
+      <map>
+        <entry key="programming2028@gmail.com">
+          <value>
+            <set>
+              <option value="Android Vitals" />
+              <option value="User Info" />
+              <option value="FST" />
+              <option value="Backup and Sync" />
+              <option value="Notifications" />
+              <option value="Firebase" />
+              <option value="Gemini" />
+              <option value="GiAS" />
+              <option value="AiCode" />
+            </set>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</application>

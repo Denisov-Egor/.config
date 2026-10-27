@@ -1,5 +1,11 @@
 <application>
   <component name="StudioBotSettingsV2">
+    <option name="agentModelId">
+      <ModelIdState>
+        <option name="id" value="Default" />
+        <option name="providerClass" value="AICode" />
+      </ModelIdState>
+    </option>
     <option name="currentModelSetId" value="00000000-0000-0000-0000-000000000000" />
     <option name="modelSets">
       <list>

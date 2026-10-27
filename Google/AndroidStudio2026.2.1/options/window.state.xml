@@ -2,10 +2,17 @@
   <component name="DimensionService">
     <location key="WELCOME_SCREEN.0.0.1920.1080" x="475" y="512" />
   </component>
+  <component name="WindowManager">
+    <frame x="0" y="0" width="1910" height="1025" extendedState="6" />
+  </component>
   <component name="WindowStateApplicationService">
-    <state x="475" y="325" width="951" height="650" key="WELCOME_SCREEN" timestamp="1792532416668">
+    <state x="0" y="0" key="UniversalFileChooserDialog" timestamp="1793098123697">
       <screen x="0" y="0" width="1920" height="1080" />
     </state>
-    <state x="475" y="325" width="951" height="650" key="WELCOME_SCREEN/0.0.1920.1080" timestamp="1792532416668" />
+    <state x="0" y="0" key="UniversalFileChooserDialog/0.0.1920.1080" timestamp="1793098123697" />
+    <state x="475" y="512" width="951" height="1025" key="WELCOME_SCREEN" timestamp="1793098126842">
+      <screen x="0" y="0" width="1920" height="1080" />
+    </state>
+    <state x="475" y="512" width="951" height="1025" key="WELCOME_SCREEN/0.0.1920.1080" timestamp="1793098126842" />
   </component>
 </application>

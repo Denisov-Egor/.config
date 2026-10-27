@@ -1,10 +1,28 @@
 <application>
   <component name="ActionsLocalSummary">
+    <e n="$Paste">
+      <i c="2" l="1793098554955" />
+    </e>
+    <e n="ActivateRunToolWindow">
+      <i c="1" l="1793098177705" />
+    </e>
+    <e n="Android.AdbDevicePairing">
+      <i c="2" l="1793101567595" />
+    </e>
     <e n="EditorPaste">
       <i c="1" l="1792529758296" />
     </e>
+    <e n="GoogleLoginV2.LoginService">
+      <i c="1" l="1793098433903" />
+    </e>
+    <e n="RedesignedRunConfigurationSelector">
+      <i c="3" l="1793101342970" />
+    </e>
     <e n="WelcomeScreen.CreateNewProject">
       <i c="2" l="1792532337728" />
+    </e>
+    <e n="WelcomeScreen.OpenProject">
+      <i c="2" l="1793098110471" />
     </e>
     <e n="WelcomeScreen.RunAndroidSdkManager">
       <i c="1" l="1792529729412" />
@@ -12,14 +30,50 @@
     <e n="WelcomeScreen.RunDeviceManager2">
       <i c="1" l="1792532385178" />
     </e>
+    <e n="android.device.screen.record">
+      <i c="1" l="1793101286526" />
+    </e>
+    <e n="android.emulator.extended.controls">
+      <i c="2" l="1793101310062" />
+    </e>
+    <e n="com.android.tools.idea.streaming.core.StreamingToolWindowManager$NewTabAction">
+      <i c="4" l="1793101577270" />
+    </e>
+    <e n="com.android.tools.idea.streaming.core.StreamingToolWindowManager$StartAvdAction">
+      <i c="1" l="1793101560727" />
+    </e>
+    <e n="com.intellij.execution.ui.RunToolbarPopupKt$createRunConfigurationWithInlines$1">
+      <i c="2" l="1793101342309" />
+    </e>
+    <e n="com.intellij.openapi.ui.DialogWrapper$5">
+      <i c="1" l="1793101600410" />
+    </e>
+    <e n="com.intellij.openapi.ui.NonModalWindowWrapper$installWindowListeners$escAction$1">
+      <i c="3" l="1793101175774" />
+    </e>
     <e n="com.intellij.openapi.ui.impl.DialogWrapperPeerImpl$AnCancelAction">
       <i c="1" l="1792529779537" />
+    </e>
+    <e n="com.intellij.openapi.wm.impl.SquareAnActionButton">
+      <i c="8" l="1793101592869" />
     </e>
     <e n="com.intellij.openapi.wm.impl.welcomeScreen.NotificationEventAction">
       <i c="1" l="1792529722081" />
     </e>
     <e n="com.intellij.openapi.wm.impl.welcomeScreen.WelcomeScreenComponentFactory$4">
       <i c="1" l="1792529711320" />
+    </e>
+    <e n="com.intellij.toolWindow.ShowMoreToolWindowsAction">
+      <i c="1" l="1793098175085" />
+    </e>
+    <e n="com.intellij.toolWindow.ToolWindowHeader$HideAction">
+      <i c="1" l="1793101265871" />
+    </e>
+    <e n="com.intellij.toolWindow.ToolWindowHeader$ShowOptionsAction">
+      <i c="2" l="1793101594357" />
+    </e>
+    <e n="editRunConfigurations">
+      <i c="1" l="1793101343569" />
     </e>
   </component>
 </application>

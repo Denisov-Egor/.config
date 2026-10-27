@@ -1,32 +1,56 @@
 <application>
+  <component name="DeviceScreenRecordingSettings">
+    <option name="recordingCount" value="1" />
+  </component>
+  <component name="FileEditorProviderManager">{}</component>
   <component name="NotRoamableUiSettings">
     <option name="fontSize" value="15.0" />
     <option name="presentationModeIdeScale" value="1.75" />
   </component>
   <component name="PropertyService"><![CDATA[{
   "keyToString": {
+    "CidrDebugProfileConversion": "true",
+    "GEMINI_INTELLIJ_INSTALLATION_ID": "3d68653b-8267-45ca-8621-5ba01a4a15a1",
     "MarketplacePluginsSearchHistory": "/tag:\"Language Pack\"",
+    "NEXT_SURVEY_TIMESTAMP": "2026-11-03T10:54:47.841242105Z",
     "RunOnceActivity.TerminalFontSettingsService.fixStoredNonMonospacedFonts": "true",
     "RunOnceActivity.TerminalOptionsProvider.TerminalEngineMigration.2026.1": "true",
     "RunOnceActivity.TerminalOptionsProvider.appTitleMigration.2026.1.1": "true",
+    "RunOnceActivity.VFSInitializationConditionsToFusReporter": "true",
+    "RunOnceActivity.cache.folding.model.on.disk.true": "true",
+    "RunOnceActivity.cidr.test.framework.showIndexingAsTask": "true",
+    "RunOnceActivity.cidr.test.roots.only": "true",
+    "RunOnceActivity.git.modal.commit.toggle": "true",
+    "RunOnceActivity.reset.auto.reparse.settings.to.default": "true",
     "SAVED_ANDROID_NPW_LANGUAGE": "Kotlin",
     "SettingsSearchHistory": "SDK Manager",
     "ask.about.ctrl.y.shortcut.v2": "true",
+    "build.toolwindow.Sync.selection.state": "com.intellij.build.BuildTreeConsoleView",
+    "cidr.dap.debuggers.lastReportedMs": "1793098727485",
+    "cidr.debugger.profiles.state.application.lastReportedMs": "1793098727484",
+    "com.google.aiplugin.rag.indexer.implementation": "com.google.aiplugin.rag.bm25.CrawlerBm25Indexer/v3",
+    "com.google.gct.login2.ui.StartupSignInDialog.shownVersion": "2026.2",
     "fileTypeChangedCounter": "1",
     "fontSizeToResetConsole": "13.0",
     "fontSizeToResetEditor": "13.0",
+    "git.working.trees.number.of.projects.with.git": "4",
     "got.it.tooltip.Plugins Auto-Update": "1",
     "ide.islands.ab3": "true",
     "ide.islands.new.darcula": "true",
+    "installed.kotlin.plugin.version": "262.9437.185.2621.16467767-AS",
     "migrate.android.sdk.path.to.roamable.storage": "false",
     "migrated.non.roamable.values.from.general.settings": "true",
     "previousColorScheme": "_@user_Islands Dark",
     "registry.to.advanced.settings.migration.build": "AI-262.9437.185.2621.16467767",
-    "settings.new.badge.shown.count.configurable.group.editor": "2",
+    "settings.new.badge.shown.count.configurable.group.editor": "3",
     "settings.new.badge.shown.count.preferences.editor": "1",
-    "studio.activity.count": "3"
+    "studio.activity.count": "28",
+    "studio.bot.shown": "true"
   },
   "keyToStringList": {
+    "DAILY_ACTION_TIMESTAMPS": [
+      "2026-10-27T10:54:47.693872735Z"
+    ],
     "fileTypeDetectors": [
       "com.intellij.ide.scratch.ScratchFileServiceImpl$Detector",
       "com.jetbrains.cidr.lang.OCHeaderFileTypeDetector",

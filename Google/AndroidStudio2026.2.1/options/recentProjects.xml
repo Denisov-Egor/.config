@@ -1,0 +1,26 @@
+<application>
+  <component name="RecentProjectsManager">
+    <option name="additionalInfo">
+      <map>
+        <entry key="$USER_HOME$/Projects/FinBank/bank-mobile">
+          <value>
+            <RecentProjectMetaInfo frameTitle="BankMobile" opened="true" projectWorkspaceId="3KxNwxOvDSmeAtXI1uc7t5mUlEE">
+              <option name="activationTimestamp" value="1793101615379" />
+              <option name="binFolder" value="$APPLICATION_HOME_DIR$/bin" />
+              <option name="build" value="AI-262.9437.185.2621.16467767" />
+              <option name="buildTimestamp" value="1790668440000" />
+              <option name="colorInfo">
+                <RecentProjectColorInfo associatedIndex="5" />
+              </option>
+              <option name="customProjectName" value="BankMobile" />
+              <frame x="0" y="0" width="1910" height="1025" extendedState="6" />
+              <option name="productionCode" value="AI" />
+              <option name="projectOpenTimestamp" value="1793098130660" />
+            </RecentProjectMetaInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="lastOpenedProject" value="$USER_HOME$/Projects/FinBank/bank-mobile" />
+  </component>
+</application>
